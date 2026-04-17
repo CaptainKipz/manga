@@ -1,49 +1,57 @@
 {
   "title": "<Kagurabachi>",
+  "description": "<Enough Time Has Passed.>",
+  "artist": "<Takeru Hokazono>",
   "author": "<Takeru Hokazono>",
   "cover": "<https://upload.wikimedia.org/wikipedia/en/d/da/Kagurabachi_Volume_1_Cover.jpg>",
   "chapters": {
     "<113>": {
       "title": "<Stone>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<wAJJLZh>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<wAJJLZh>/"
       },
       "last_updated": "1772245680"
     },
-   "<114>": {
+     "<114>": {
       "title": "<Kunishige Rokuhira>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<SIOnmQ2>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<SIOnmQ2>/"
       },
       "last_updated": "1772853600"
     },
-   "<115>": {
+     "<115>": {
       "title": "<Swordsmith>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<pCgeGcM>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<pCgeGcM>/"
       },
       "last_updated": "1773459000"
     },
-    "<116>": {
+     "<116>": {
       "title": "<Princess>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<WDDiBtj>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<WDDiBtj>/"
       },
       "last_updated": "1774662000"
     },
-   "<117>": {
+     "<117>": {
       "title": "<Irishima Conference>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<7MOe4UM>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<7MOe4UM>/"
       },
       "last_updated": "1775268000"
     },
-   "<118>": {
+     "<118>": {
       "title": "<Irishima Conference: Section 2>",
+      "volume": "<N/A>",
       "groups": {
-        "<group name>": "/proxy/api/imgur/chapter/<V7X1UJs>/"
+        "<kagurabachi>": "/proxy/api/imgur/chapter/<V7X1UJs>/"
       },
       "last_updated": "1775862780"
-    }
+    },
   }
 }
